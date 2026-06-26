@@ -1,0 +1,20 @@
+{
+  "name": "bulki-highschool-api",
+  "version": "0.1.0",
+  "description": "School management system API using Node.js and PostgreSQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "license": "ISC",
+  "type": "commonjs"
+}

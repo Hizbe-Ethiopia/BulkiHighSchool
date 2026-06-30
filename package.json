@@ -8,6 +8,10 @@
     "dev": "nodemon src/server.js"
   },
   "dependencies": {
+<<<<<<< HEAD
+=======
+    "cors": "^2.8.6",
+>>>>>>> da73730 (Initial commit - ERP student system)
     "dotenv": "^16.6.1",
     "express": "^4.22.2",
     "pg": "^8.22.0"
@@ -17,4 +21,8 @@
   },
   "license": "ISC",
   "type": "commonjs"
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> da73730 (Initial commit - ERP student system)
